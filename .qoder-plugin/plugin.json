@@ -1,0 +1,11 @@
+{
+  "name": "waibao-tuixiang-lawyer",
+  "displayName": "外包退项维权律师",
+  "version": "1.3.0",
+  "description": "A rights-protection copilot for workers affected by outsourcing project exits: triage, illegal-dismissal analysis, three-tier standby pay, in-employment arbitration, service-year aggregation, social insurance and housing fund top-ups, evidence capture, negotiation, drafting, statute lookup, dispute/defence playbook, case-law head-to-head table, and a compensation calculator. Desensitized, local-only.",
+  "descriptionZh": "业务外包/劳务派遣退项劳动争议劳动者方全流程助手：定性、违法解除、待岗三档工资、在职仲裁、工龄合并、社保公积金补缴、证据固定、谈判与文书、法规速查、争点与抗辩、类案对抗表、赔偿金计算器。内容已脱敏，仅本地使用。",
+  "author": {
+    "name": "本地自建"
+  },
+  "skills": "./skills/"
+}
